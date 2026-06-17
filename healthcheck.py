@@ -11,3 +11,6 @@ for name, url in SERVICES.items():
         print(f"[+] {name}: {code}")
     except Exception as exc:
         print(f"[-] {name}: DOWN ({exc})")
+
+if __name__ == "__main__":
+    print("health check finished")
